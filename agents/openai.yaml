@@ -1,0 +1,4 @@
+interface:
+  display_name: "jk-agent-schedule"
+  short_description: "为 Codex、WorkBuddy 和 DeepSeek Harness 设置定时任务，逐项匹配并核对模型"
+  default_prompt: "使用 $jk-agent-schedule 为当前项目规划桌面定时任务，逐项列出执行范围、时间、验收标准、模型和推理强度建议，先不创建或启用。"
